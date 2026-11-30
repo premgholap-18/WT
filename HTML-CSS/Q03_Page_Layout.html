@@ -1,35 +1,53 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>
-      Header Footer Layout
-    </title>
+    <title>Header Footer Layout</title>
     <style>
-      *{box-sizing:border-box} .page{border:3px double #555;width:85%;min-height:420px}
-header,footer{padding:12px;height:90px;border:2px solid #777}
-main{display:flex;min-height:250px} aside{width:25%;padding:10px;border:2px solid #777}
-article{flex:1;padding:10px;border:2px solid #777}
+      * {
+        box-sizing: border-box;
+      }
+
+      .page {
+        border: 3px double #555;
+        width: 85%;
+        min-height: 420px;
+      }
+
+      header, footer {
+        padding: 12px;
+        height: 90px;
+        border: 2px solid #777;
+      }
+
+      main {
+        display: flex;
+        min-height: 250px;
+      }
+
+      aside {
+        width: 25%;
+        padding: 10px;
+        border: 2px solid #777;
+      }
+
+      article {
+        flex: 1;
+        padding: 10px;
+        border: 2px solid #777;
+      }
     </style>
   </head>
   <body>
     <div class="page">
       <header>
-        <h2>
-          This is a header.
-        </h2>
+        <h2>This is a header.</h2>
       </header>
       <main>
-        <aside>
-          Look in the box at the right for some information.
-        </aside>
-        <article>
-          Here is some information.
-        </article>
+        <aside>Look in the box at the right for some information.</aside>
+        <article>Here is some information.</article>
       </main>
       <footer>
-        <h2>
-          This is a footer.
-        </h2>
+        <h2>This is a footer.</h2>
       </footer>
     </div>
   </body>
