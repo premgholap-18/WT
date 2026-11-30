@@ -14,7 +14,6 @@
         $s = $_POST['small'];
         $p = (int) $_POST['pos'];
         $l = (int) $_POST['len'];
-
         echo "Delete: " . substr_replace($b, '', $p, $l) . "<br>";
         echo "Insert: " . substr_replace($b, $s, $p, 0) . "<br>";
         echo "Replace: " . substr_replace($b, $s, $p, $l) . "<br>";
