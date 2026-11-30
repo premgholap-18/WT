@@ -14,15 +14,12 @@
         $total = array_sum($marks);
         $per = $total / 5;
         $grade = $per >= 75 ? 'A' : ($per >= 60 ? 'B' : ($per >= 40 ? 'C' : 'Fail'));
-
         echo "<h3>Result for " . htmlspecialchars($_POST['student']) . "</h3>";
         echo "<table border=1>";
         echo "<tr><th>Sr</th><th>Subject</th><th>Marks</th></tr>";
-
         for ($i = 0; $i < 5; $i++) {
             echo "<tr><td>" . ($i + 1) . "</td><td>" . htmlspecialchars($sub[$i] ?? 'Subject') . "</td><td>" . ($marks[$i] ?? 0) . "</td></tr>";
         }
-
         echo "<tr><td colspan=2>Total / Percentage / Grade</td><td>$total / $per% / $grade</td></tr>";
         echo "</table>";
     }

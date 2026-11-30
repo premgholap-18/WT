@@ -12,7 +12,6 @@
         $b = $_POST['big'];
         $s = $_POST['small'];
         $p = strpos($b, $s);
-
         echo "Starts with small string: " . (strpos($b, $s) === 0 ? 'Yes' : 'No') . "<br>";
         echo "Position: " . ($p === false ? 'Not found' : $p) . "<br>";
         echo "First N compare: " . (strncasecmp($b, $s, (int) $_POST['n']) == 0 ? 'Equal' : 'Not equal');

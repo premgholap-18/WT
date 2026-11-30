@@ -11,7 +11,6 @@
     function greet($student = 'Student', $college = 'your college', $message = 'Welcome') {
         return "$message $student from $college!";
     }
-
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         echo greet(
             $_POST['student'] ?: 'Student',

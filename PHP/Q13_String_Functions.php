@@ -13,7 +13,6 @@
         }
         return $n;
     }
-
     function vowels($s) {
         $c = 0;
         for ($i = 0; $i < strlen($s); $i++) {
@@ -23,10 +22,8 @@
         }
         return $c;
     }
-
     if (isset($_POST['str'])) {
         $s = $_POST['str'];
-
         echo "Length: " . lengthOwn($s) . "<br>";
         echo "Vowels: " . vowels($s) . "<br>";
         echo "Title: " . ucwords(strtolower($s)) . "<br>";
